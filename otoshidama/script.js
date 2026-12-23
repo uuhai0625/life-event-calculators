@@ -51,7 +51,7 @@ async function showProducts(keyword, labelText) {
   }
 }
 
-// 学齢ごとの標準額: インテージ「2026年お年玉調査」(2025年11月、全国15〜79歳5,000人)の「渡す相手の学齢別 1人あたりの金額」で
+// 学齢ごとの標準額: インテージの2027年お年玉調査(2026年11月、全国15〜79歳5,000人)の「渡す相手の学齢別 1人あたりの金額」で
 // 最も多かった金額帯に収まるキリのよい額(帯の上限)。未就学1〜1,000円/小学低学年 2,001〜3,000円/小学高学年・中学生 4,001〜5,000円/高校生・大学等 9,001〜1万円。
 // 「控えめ」「多め」は、金額の段階(LADDER)を1つ下げた額・上げた額(当サイトの整理。続柄の傾向は解説記事による)。
 // 上限は1万円(出典に書かれた祖父母の額は中高生で1万円まで)。
@@ -181,7 +181,7 @@ function calc() {
   resultAmount.textContent = yenText(total);
   resultRange.textContent = `目安レンジ(段階表による幅):控えめ ¥${yenText(low)} 〜 多め ¥${yenText(high)}`;
   resultAdvice.textContent = level.advice;
-  resultBreakdown.textContent = `内訳: ${lastBreakdown}(標準は、インテージ「2026年お年玉調査」で最も多かった金額帯に収まる額)`;
+  resultBreakdown.textContent = `内訳: ${lastBreakdown}(標準は、インテージの2027年お年玉調査で最も多かった金額帯に収まる額)`;
   resultLive.textContent = `${people}人分のお年玉の総額の目安は、${level.label}で${yenText(total)}円です。`;
   shareRow.classList.add('show');
 
